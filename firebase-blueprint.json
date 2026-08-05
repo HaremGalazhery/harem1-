@@ -1,0 +1,30 @@
+{
+  "entities": {
+    "Credential": {
+      "title": "Credential",
+      "description": "Store password credentials",
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "email": {
+          "type": "string"
+        },
+        "password": {
+          "type": "string"
+        },
+        "timestamp": {
+          "type": "string"
+        }
+      },
+      "required": ["id", "email", "password", "timestamp"]
+    }
+  },
+  "firestore": {
+    "credentials/{credentialId}": {
+      "schema": "Credential",
+      "description": "Active credentials"
+    }
+  }
+}
